@@ -1,27 +1,23 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,100:172554&height=160&section=header&text=KHALED%20ABBASSI&fontSize=42&fontColor=FFFFFF&fontAlignY=42&desc=CLOUD%20INFRASTRUCTURE%20%7C%20SECURITY%20%7C%20SYSTEMS%20ARCHITECTURE&descSize=13&descAlignY=68&descColor=93C5FD"/>
-
-**Building reliable, scalable, and secure infrastructure.**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0D0D0D&height=145&section=header&text=KHALED%20ABBASSI&fontSize=40&fontColor=FFFFFF&fontAlignY=42&desc=CLOUD%20INFRASTRUCTURE%20%2F%20SECURITY%20%2F%20SYSTEMS%20ARCHITECTURE&descSize=12&descAlignY=70&descColor=AAAAAA"/>
 
 </div>
 
----
+## ABOUT
 
-<h3 align="left">01 / ABOUT</h3>
+Focused on cloud infrastructure, security engineering, and distributed systems. Interested in building reliable architectures, automating infrastructure, and securing modern computing environments.
 
-Focused on cloud infrastructure, security engineering, and distributed systems. Interested in infrastructure automation, secure architecture, system reliability, and scalable cloud environments.
-
-<h3 align="left">02 / EDUCATION</h3>
+## EDUCATION & CERTIFICATIONS
 
 **Licence en Sciences Informatiques**  
 Institut Supérieur d'Informatique et de Gestion de Kairouan (ISIGK) · 2026
 
-<h3 align="left">03 / CERTIFICATIONS</h3>
-
 **CompTIA Security+** · In Progress
 
-<h3 align="left">04 / TECHNOLOGY STACK</h3>
+## TECHNOLOGY STACK
+
+<div align="center">
 
 **CLOUD & INFRASTRUCTURE**
 
@@ -35,19 +31,21 @@ Institut Supérieur d'Informatique et de Gestion de Kairouan (ISIGK) · 2026
 
 <img src="https://skillicons.dev/icons?i=go&theme=dark" />
 
-<h3 align="left">05 / ENGINEERING FOCUS</h3>
+</div>
 
-| DOMAIN | FOCUS |
+## ENGINEERING FOCUS
+
+| DOMAIN | SPECIALIZATION |
 |:---|:---|
-| CLOUD | Infrastructure · IaC · AWS |
-| SECURITY | IAM · Network Security · Hardening |
-| ARCHITECTURE | Distributed Systems · High Availability |
-| OPERATIONS | Monitoring · Automation · Reliability |
+| Cloud | Infrastructure · IaC · AWS |
+| Security | IAM · Network Security · Hardening |
+| Architecture | Distributed Systems · High Availability |
+| Operations | Monitoring · Automation · Reliability |
 
 ---
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:172554,100:0B1220&height=85&section=footer&text=DESIGN%20%E2%80%A2%20AUTOMATE%20%E2%80%A2%20REFINE%20%E2%80%A2%20SCALE&fontSize=17&fontColor=93C5FD"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0D0D0D&height=65&section=footer&text=DESIGN%20%2F%20AUTOMATE%20%2F%20REFINE%20%2F%20SCALE&fontSize=15&fontColor=AAAAAA"/>
 
 </div>
