@@ -56,5 +56,8 @@
 </p>
 
 <p align="center">
-  <strong>DESIGN <span style="color:#64748b">/</span> BUILD <span style="color:#64748b">/</span> SCALE <span style="color:#64748b">/</span> REFINE</strong>
+  <img src="https://img.shields.io/badge/DESIGN-102A27?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/BUILD-174A3A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SCALE-23865B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/REFINE-8BC9A8?style=for-the-badge&logoColor=black" />
 </p>
