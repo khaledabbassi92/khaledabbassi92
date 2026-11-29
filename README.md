@@ -5,7 +5,6 @@
 <p align="center">
   <strong>CLOUD INFRASTRUCTURE · SYSTEMS ENGINEERING · CYBERSECURITY</strong>
 </p>
-
 <p align="center">
   Computer Science graduate focused on building reliable infrastructure, scalable systems, and secure environments.<br/>
   <em>Valve inspired.</em>
