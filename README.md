@@ -1,4 +1,6 @@
-<h1 align="center">Khaled Abbassi</h1>
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=1D4ED8&center=true&vCenter=true&width=600&lines=KHALED+ABBASSI;CLOUD+%7C+SYSTEMS+%7C+SECURITY;DESIGN+%E2%86%92+BUILD+%E2%86%92+SCALE+%E2%86%92+REFINE" alt="Typing SVG" />
+</h1>
 
 <p align="center">
   <strong>CLOUD INFRASTRUCTURE · SYSTEMS ENGINEERING · CYBERSECURITY</strong>
@@ -41,14 +43,12 @@
 
 `CLOUD ARCHITECTURE` · `DISTRIBUTED SYSTEMS` · `AUTOMATION` · `RELIABILITY` · `SECURITY` · `SCALABILITY`
 
-## 📦 Featured Projects
+## 📊 GitHub Stats
 
-| Project | Description | Language |
-|---|---|---|
-| [self-hosting-compiler](https://github.com/khaledabbassi92/self-hosting-compiler) | A compiler that compiles itself | Rust |
-| [fault-tolerant-distributed-lb](https://github.com/khaledabbassi92/fault-tolerant-distributed-lb) | Fault-tolerant distributed load balancer | — |
-| [mmo-game](https://github.com/khaledabbassi92/mmo-game) | Multiplayer online game | Rust |
-| [web-application](https://github.com/khaledabbassi92/web-application) | Web application | JavaScript |
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=khaledabbassi92&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khaledabbassi92&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
 <p align="center">
   <strong>DESIGN → BUILD → SCALE → REFINE</strong>
