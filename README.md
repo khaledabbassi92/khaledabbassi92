@@ -56,8 +56,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/DESIGN-102A27?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/BUILD-174A3A?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/SCALE-23865B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/REFINE-8BC9A8?style=for-the-badge&logoColor=black" />
+  <img src="https://img.shields.io/badge/DESIGN-14213D?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/BUILD-1D3557?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/SCALE-457B9D?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/REFINE-A8DADC?style=for-the-badge&logoColor=black" />
 </p>
