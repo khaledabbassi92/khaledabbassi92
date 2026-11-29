@@ -56,5 +56,5 @@
 </p>
 
 <p align="center">
-  <strong>DESIGN → BUILD → SCALE → REFINE</strong>
+  <strong>DESIGN <span style="color:#64748b">/</span> BUILD <span style="color:#64748b">/</span> SCALE <span style="color:#64748b">/</span> REFINE</strong>
 </p>
