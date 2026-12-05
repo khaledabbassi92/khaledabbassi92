@@ -51,15 +51,16 @@
 
 `CLOUD ARCHITECTURE` · `DISTRIBUTED SYSTEMS` · `AUTOMATION` · `RELIABILITY` · `SECURITY` · `SCALABILITY`
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khaledabbassi92&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" width="48%" alt="Most Used Languages" />
+  <img src="https://img.shields.io/github/followers/khaledabbassi92?label=Followers&style=for-the-badge&logo=github&color=1D4ED8" />
+  <img src="https://img.shields.io/github/repos/khaledabbassi92?label=Public%20Repos&style=for-the-badge&color=334155" />
+  <img src="https://img.shields.io/github/stars/khaledabbassi92?affiliations=OWNER&label=Total%20Stars&style=for-the-badge&color=457B9D" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/DESIGN-14213D?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/BUILD-1D3557?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/SCALE-457B9D?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/REFINE-A8DADC?style=for-the-badge&logoColor=black" />
+  <a href="https://github.com/khaledabbassi92">
+    <img src="https://img.shields.io/badge/VIEW%20GITHUB%20PROFILE-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
