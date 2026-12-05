@@ -54,6 +54,10 @@
 ## 📊 GitHub Stats
 
 <p align="center">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khaledabbassi92&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" width="48%" alt="Most Used Languages" />
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/DESIGN-14213D?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/BUILD-1D3557?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/SCALE-457B9D?style=for-the-badge&logoColor=white" />
