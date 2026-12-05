@@ -53,8 +53,12 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=khaledabbassi92&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=86400" alt="Khaled's GitHub Stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khaledabbassi92&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=86400" alt="Most Used Languages" />
+  <a href="https://github.com/khaledabbassi92">
+    <img src="https://github-readme-stats.vercel.app/api?username=khaledabbassi92&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Stats" />
+  </a>
+  <a href="https://github.com/khaledabbassi92">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khaledabbassi92&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&size_weight=0.5&count_weight=0.5" height="180" alt="Most Used Languages" />
+  </a>
 </p>
 
 <p align="center">
