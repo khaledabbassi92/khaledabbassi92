@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  Computer Science graduate focused on building reliable infrastructure, scalable systems, and secure environments.<br/>
+  Focused on building reliable infrastructure, scalable systems, and secure environments.<br/>
   <em>Valve inspired.</em>
 </p>
 
@@ -19,7 +19,7 @@
 
 ## 🎓 Education
 
-- **Licence in Computer Science**
+- **Bachelor in Computer Science**
 - **CompTIA Security+**
 
 ## 🛠️ Technical Stack
