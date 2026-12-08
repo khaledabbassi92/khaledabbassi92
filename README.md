@@ -17,11 +17,6 @@
 
 ---
 
-## 🎓 Education
-
-- **Bachelor in Computer Science**
-- **CompTIA Security+**
-
 ## 🛠️ Technical Stack
 
 <p align="center">
@@ -48,17 +43,6 @@
 
 `CLOUD ARCHITECTURE` · `DISTRIBUTED SYSTEMS` · `AUTOMATION` · `RELIABILITY` · `SECURITY` · `SCALABILITY`
 
-## 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://img.shields.io/github/followers/khaledabbassi92?label=Followers&style=for-the-badge&logo=github&color=1D4ED8" />
-  <img src="https://img.shields.io/github/repos/khaledabbassi92?label=Public%20Repos&style=for-the-badge&color=334155" />
-  <img src="https://img.shields.io/github/stars/khaledabbassi92?affiliations=OWNER&label=Total%20Stars&style=for-the-badge&color=457B9D" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/github/last-commit/khaledabbassi92/khaledabbassi92?label=Last%20Profile%20Update&style=for-the-badge&color=334155" />
-</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/DESIGN-14213D?style=for-the-badge&logoColor=white" />
