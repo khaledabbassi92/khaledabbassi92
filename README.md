@@ -1,52 +1,51 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=1D4ED8&center=true&vCenter=true&width=600&lines=KHALED+ABBASSI;CLOUD+%7C+SYSTEMS+%7C+SECURITY;DESIGN+%E2%86%92+BUILD+%E2%86%92+SCALE+%E2%86%92+REFINE" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1200&color=1D4ED8&center=true&vCenter=true&width=600&lines=Khaled+Abbassi;Cloud+%C2%B7+Systems+%C2%B7+Security" alt="Khaled Abbassi" />
 </h1>
 
 <p align="center">
-  <strong>CLOUD INFRASTRUCTURE · SYSTEMS ENGINEERING · CYBERSECURITY</strong>
+  Building reliable infrastructure, scalable systems, and secure environments.
 </p>
 
 <p align="center">
-  Focused on building reliable infrastructure, scalable systems, and secure environments.<br/>
-  <em>Valve inspired.</em>
+  <sub>📍 Tunisia &nbsp;·&nbsp; UTC+01:00</sub>
 </p>
 
-<p align="center">
-  📍 Tunisia &nbsp;·&nbsp; 🕐 UTC+01:00
-</p>
+<br/>
 
 ---
 
-## 🛠️ Technical Stack
+## Focus
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CLOUD%20%26%20INFRASTRUCTURE-1D4ED8?style=flat-square" />
-  <img src="https://img.shields.io/badge/SYSTEMS%20%26%20NETWORKING-334155?style=flat-square" />
-  <img src="https://img.shields.io/badge/PROGRAMMING%20%26%20SCRIPTING-334155?style=flat-square" />
-  <img src="https://img.shields.io/badge/DEVOPS%20%26%20AUTOMATION-334155?style=flat-square" />
-  <img src="https://img.shields.io/badge/SECURITY%20ENGINEERING-334155?style=flat-square" />
-  <img src="https://img.shields.io/badge/MONITORING%20%26%20OBSERVABILITY-334155?style=flat-square" />
-  <img src="https://img.shields.io/badge/TESTING%20%26%20QUALITY-334155?style=flat-square" />
+  <img src="https://img.shields.io/badge/Cloud%20Architecture-1D4ED8?style=flat-square" />
+  <img src="https://img.shields.io/badge/Distributed%20Systems-1D4ED8?style=flat-square" />
+  <img src="https://img.shields.io/badge/Automation-1D4ED8?style=flat-square" />
+  <img src="https://img.shields.io/badge/Security-1D4ED8?style=flat-square" />
+  <img src="https://img.shields.io/badge/Reliability-1D4ED8?style=flat-square" />
 </p>
 
+## Languages
+
 <p align="center">
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-F89820?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Rust-0F172A?style=flat-square&logo=rust&logoColor=white" />
+  <img src="https://img.shields.io/badge/Go-0F172A?style=flat-square&logo=go&logoColor=00ADD8" />
+  <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB" />
+  <img src="https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=F89820" />
+  <img src="https://img.shields.io/badge/C-0F172A?style=flat-square&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-0F172A?style=flat-square&logo=cplusplus&logoColor=00599C" />
+  <img src="https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E" />
 </p>
 
-## 🧭 Engineering Focus
+## Disciplines
 
-`CLOUD ARCHITECTURE` · `DISTRIBUTED SYSTEMS` · `AUTOMATION` · `RELIABILITY` · `SECURITY` · `SCALABILITY`
+| Infrastructure | Engineering | Operations |
+| :--- | :--- | :--- |
+| Cloud & Infrastructure | Programming & Scripting | Monitoring & Observability |
+| Systems & Networking | Security Engineering | DevOps & Automation |
+| | Testing & Quality | |
 
+<br/>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/DESIGN-14213D?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/BUILD-1D3557?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/SCALE-457B9D?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/REFINE-A8DADC?style=for-the-badge&logoColor=black" />
+  <sub><b>Design</b> → <b>Build</b> → <b>Scale</b> → <b>Refine</b></sub>
 </p>
