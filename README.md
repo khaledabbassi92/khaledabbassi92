@@ -1,4 +1,4 @@
-#  
+#
 
 <h1 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=E5E7EB&center=true&vCenter=true&width=650&lines=KHALED+ABBASSI;CLOUD+%7C+SYSTEMS+%7C+SECURITY;DESIGN+%E2%86%92+BUILD+%E2%86%92+SCALE+%E2%86%92+REFINE" alt="Khaled Abbassi — Cloud, Systems and Security" />
