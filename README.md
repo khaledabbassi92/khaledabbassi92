@@ -1,33 +1,32 @@
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2800&pause=900&color=4ADE80&center=true&vCenter=true&width=700&lines=KHALED+ABBASSI;THREAT+HUNTER;CLOUD+SENTINEL;TARGET+ACQUIRED;RECON+%E2%86%92+TRACE+%E2%86%92+TRAP+%E2%86%92+SEAL" alt="Khaled Abbassi, Threat Hunter" />
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/STATUS-ACTIVE%20HUNT-14532D?style=for-the-badge&labelColor=052E16&color=22C55E" alt="Status: Active Hunt" />
 </p>
 
-<h1 align="center">KHALED ABBASSI</h1>
-<h3 align="center">Cloud Engineer · Threat Hunter</h3>
-
 <p align="center">
-  <i>I find the weak points in cloud systems before someone else does, then build the walls that stay up.</i>
+  <i>I hunt misconfigurations, dormant access, and silent drift in cloud environments, then build the traps that catch them next time.</i>
 </p>
 
 <p align="center">
-  <code>📍 TUNISIA</code> &nbsp;·&nbsp; <code>🕒 UTC+01:00</code> &nbsp;·&nbsp; <code>🎯 OPEN TO COLLABORATION</code>
+  <code>📍 TUNISIA</code> &nbsp;·&nbsp; <code>🕒 UTC+01:00</code> &nbsp;·&nbsp; <code>🎯 OPEN FOR ENGAGEMENTS</code>
 </p>
 
 ---
 
-## 🌲 The Hunting Ground
+## 🌲 Hunting Grounds
 
-Three areas I track constantly:
-
-| Territory | What I'm looking for |
+| Terrain | Prey |
 |---|---|
-| ☁️ **Cloud** | Over-permissioned roles, exposed storage, drift from the intended config |
-| 🔑 **Identity** | Standing admin access, stale keys, accounts nobody remembers owning |
-| 🌐 **Network** | Open paths nobody meant to leave open, flat networks, unmonitored egress |
+| ☁️ **Cloud** | Over-privileged roles, exposed buckets, drifted configs, shadow resources |
+| 🔑 **Identity** | Standing admin, stale keys, forgotten service accounts, token sprawl |
+| 🌐 **Network** | Open ingress nobody meant to open, flat VPCs, unmonitored egress |
 
 ---
 
-## 🧭 Tracking Kit
+## 🧭 Kit & Loadout
 
 <p align="center">
   <img src="https://img.shields.io/badge/Terraform-14532D?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
@@ -44,28 +43,35 @@ Three areas I track constantly:
 ## 📜 Hunt Log
 
 ```
-DAY 01  ▸  Spot   →  Find the open path, the stale key, the drifted config
-DAY 02  ▸  Trace  →  Follow it back: who made it, what it touches, how far it goes
-DAY 03  ▸  Trap   →  Write detection that fires on the same behavior next time
-DAY 04  ▸  Seal   →  Fix it in code, so the gap closes for good
-           ↺  repeat
+[ 01 ] RECON    ▸  Map the attack surface. Enumerate roles, endpoints, and trust paths.
+[ 02 ] IOC      ▸  Spot the indicators: the odd token, the unexpected assume-role, the drifted config.
+[ 03 ] PIVOT    ▸  Trace lateral movement. Follow the path back to its origin and forward to its blast radius.
+[ 04 ] TRAP     ▸  Write detections mapped to MITRE ATT&CK TTPs so the same behavior trips the wire.
+[ 05 ] SEAL     ▸  Close the gap in code. Remediate at the source, not the symptom.
+              ↺  next hunt begins
 ```
 
-Every finding becomes a rule, and every rule gets tested. A hunt isn't finished until the next one is harder to find.
+Every finding becomes a detection, and every detection gets replayed. A hunt is never closed. It just moves to a harder target.
 
 ---
 
 ## 🐾 Field Rules
 
-- **Trust nothing by default.** Every role, port, and token has to justify itself.
-- **Write it down as code.** If it can't be rebuilt from a repo, it doesn't really exist.
-- **Quiet alerts only.** An alert nobody reads is just noise.
+- **Zero trust by default.** Every role, port, and token has to justify its access.
+- **No ghosts.** If it isn't in code, it doesn't exist. Rebuild it from the repo or treat it as suspect.
+- **Signal over noise.** An alert nobody triages is a blind spot wearing a badge.
+- **Assume breach.** Hunt as if the attacker is already inside, because sometimes they are.
 
 ---
 
-## 📡 Make Contact
+## 🎯 Engagements
 
-Looking for cloud security reviews, IAM audits, or help turning manual checks into automated ones?
+Available for:
+
+- Cloud security reviews and posture assessments
+- IAM audits, privilege cleanup, and least-privilege redesign
+- Detection engineering and threat hunting playbooks
+- Turning manual checks into hardened, repeatable pipelines
 
 <p align="center">
   <img src="https://img.shields.io/badge/EMAIL-14532D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
