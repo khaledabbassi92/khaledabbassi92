@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <code>📍 TUNISIA</code> &nbsp;·&nbsp; <code>🕒 UTC+01:00</code> &nbsp;·&nbsp; <code>🎯 OPEN FOR ENGAGEMENTS</code>
+  <code>📍 TUNISIA</code> &nbsp;·&nbsp; <code>🕒 UTC+01:00</code>
 </p>
 
 ---
