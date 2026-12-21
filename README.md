@@ -1,61 +1,73 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=E5E7EB&center=true&vCenter=true&width=650&lines=KHALED+ABBASSI;CLOUD+ENGINEERING+%7C+CYBERSECURITY;DESIGN+%E2%86%92+HARDEN+%E2%86%92+SCALE+%E2%86%92+REFINE" alt="Khaled Abbassi — Cloud Engineering and Cybersecurity" />
-</h1>
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-ACTIVE%20HUNT-14532D?style=for-the-badge&labelColor=052E16&color=22C55E" alt="Status: Active Hunt" />
+</p>
+
+<h1 align="center">KHALED ABBASSI</h1>
+<h3 align="center">Cloud Engineer · Threat Hunter</h3>
 
 <p align="center">
-  <strong>CLOUD ENGINEERING &nbsp;·&nbsp; CYBERSECURITY</strong>
+  <i>I find the weak points in cloud systems before someone else does, then build the walls that stay up.</i>
 </p>
 
 <p align="center">
-  Building reliable cloud infrastructure and secure systems.
-  <br/>
-  <sub>Valve-inspired engineering philosophy.</sub>
-</p>
-
-<p align="center">
-  <code>TUNISIA</code> &nbsp;·&nbsp; <code>UTC+01:00</code>
+  <code>📍 TUNISIA</code> &nbsp;·&nbsp; <code>🕒 UTC+01:00</code> &nbsp;·&nbsp; <code>🎯 OPEN TO COLLABORATION</code>
 </p>
 
 ---
 
-<h2 align="center">TECHNICAL STACK</h2>
+## 🌲 The Hunting Ground
+
+Three areas I track constantly:
+
+| Territory | What I'm looking for |
+|---|---|
+| ☁️ **Cloud** | Over-permissioned roles, exposed storage, drift from the intended config |
+| 🔑 **Identity** | Standing admin access, stale keys, accounts nobody remembers owning |
+| 🌐 **Network** | Open paths nobody meant to leave open, flat networks, unmonitored egress |
+
+---
+
+## 🧭 Tracking Kit
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CLOUD%20ARCHITECTURE-1D4ED8?style=flat-square" alt="Cloud Architecture" />
-  <img src="https://img.shields.io/badge/INFRASTRUCTURE%20AS%20CODE-1E293B?style=flat-square" alt="Infrastructure as Code" />
-  <img src="https://img.shields.io/badge/SECURITY%20ENGINEERING-1D4ED8?style=flat-square" alt="Security Engineering" />
-  <img src="https://img.shields.io/badge/OBSERVABILITY%20%26%20DEFENSE-1E293B?style=flat-square" alt="Observability and Defense" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Go-0F172A?style=flat-square&logo=go&logoColor=00ADD8" alt="Go" />
-  <img src="https://img.shields.io/badge/Rust-0F172A?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/Bash-0F172A?style=flat-square&logo=gnubash&logoColor=4EAA25" alt="Bash" />
-  <img src="https://img.shields.io/badge/Terraform-0F172A?style=flat-square&logo=terraform&logoColor=844FBA" alt="Terraform" />
-  <img src="https://img.shields.io/badge/Kubernetes-0F172A?style=flat-square&logo=kubernetes&logoColor=326CE5" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/Linux-0F172A?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux" />
+  <img src="https://img.shields.io/badge/Terraform-14532D?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/Kubernetes-14532D?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/Linux-14532D?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
+  <img src="https://img.shields.io/badge/Go-14532D?style=flat-square&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/Rust-14532D?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Python-14532D?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Bash-14532D?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
 </p>
 
 ---
 
-<h2 align="center">ENGINEERING FOCUS</h2>
+## 📜 Hunt Log
+
+```
+DAY 01  ▸  Spot   →  Find the open path, the stale key, the drifted config
+DAY 02  ▸  Trace  →  Follow it back: who made it, what it touches, how far it goes
+DAY 03  ▸  Trap   →  Write detection that fires on the same behavior next time
+DAY 04  ▸  Seal   →  Fix it in code, so the gap closes for good
+           ↺  repeat
+```
+
+Every finding becomes a rule, and every rule gets tested. A hunt isn't finished until the next one is harder to find.
+
+---
+
+## 🐾 Field Rules
+
+- **Trust nothing by default.** Every role, port, and token has to justify itself.
+- **Write it down as code.** If it can't be rebuilt from a repo, it doesn't really exist.
+- **Quiet alerts only.** An alert nobody reads is just noise.
+
+---
+
+## 📡 Make Contact
+
+Looking for cloud security reviews, IAM audits, or help turning manual checks into automated ones?
 
 <p align="center">
-  <code>ZERO TRUST</code> &nbsp;·&nbsp;
-  <code>IAM &amp; HARDENING</code> &nbsp;·&nbsp;
-  <code>CLOUD NETWORKING</code>
-  <br/><br/>
-  <code>AUTOMATION</code> &nbsp;·&nbsp;
-  <code>THREAT DETECTION</code> &nbsp;·&nbsp;
-  <code>RELIABILITY</code>
-</p>
-
-<br/>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/01-DESIGN-0F172A?style=for-the-badge" alt="01 Design" />
-  <img src="https://img.shields.io/badge/02-HARDEN-1E293B?style=for-the-badge" alt="02 Harden" />
-  <img src="https://img.shields.io/badge/03-SCALE-1E3A8A?style=for-the-badge" alt="03 Scale" />
-  <img src="https://img.shields.io/badge/04-REFINE-1D4ED8?style=for-the-badge" alt="04 Refine" />
+  <img src="https://img.shields.io/badge/EMAIL-14532D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/LINKEDIN-052E16?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </p>
