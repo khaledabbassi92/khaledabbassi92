@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <i>I hunt misconfigurations, dormant access, and silent drift in cloud environments, then build the traps that catch them next time.</i>
+  <i>I hunt misconfigurations, dormant access, and silent drift in cloud environments, then build the mechanisms that fixes them.</i>
 </p>
 
 <p align="center">
