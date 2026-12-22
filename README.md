@@ -1,4 +1,4 @@
-<p align="center">
+<p align="center"> 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2800&pause=900&color=4ADE80&center=true&vCenter=true&width=700&lines=KHALED+ABBASSI;THREAT+HUNTER;CLOUD+SENTINEL;TARGET+ACQUIRED;RECON+%E2%86%92+TRACE+%E2%86%92+TRAP+%E2%86%92+SEAL" alt="Khaled Abbassi, Threat Hunter" />
 </p>
 
