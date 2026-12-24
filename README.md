@@ -1,14 +1,14 @@
- <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2800&pause=900&color=4ADE80&center=true&vCenter=true&width=750&lines=KHALED+ABBASSI;CLOUD+ENGINEERING;SYSTEMS+%26+INFRASTRUCTURE;CYBERSECURITY+ENGINEERING;DESIGN+%E2%86%92+BUILD+%E2%86%92+SECURE+%E2%86%92+OPERATE" alt="Khaled Abbassi — Cloud, Systems and Cybersecurity Engineer" />
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2800&pause=900&color=4ADE80&center=true&vCenter=true&width=700&lines=KHALED+ABBASSI;CLOUD+ENGINEER;SECURITY+ARCHITECT;LINUX+SYSTEMS+ADMINISTRATOR;DESIGN+%E2%86%92+BUILD+%E2%86%92+SECURE+%E2%86%92+SCALE" alt="Khaled Abbassi, Cloud Engineering and Security" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SYSTEM-OPERATIONAL-14532D?style=for-the-badge&labelColor=052E16&color=22C55E" />
-  <img src="https://img.shields.io/badge/FOCUS-INFRASTRUCTURE-14532D?style=for-the-badge&labelColor=052E16&color=22C55E" />
+  <img src="https://img.shields.io/badge/STATUS-BUILDING%20INFRASTRUCTURE-14532D?style=for-the-badge&labelColor=052E16&color=22C55E" alt="Status: Building Infrastructure" />
 </p>
 
 <p align="center">
-  <i>I build, operate, and secure infrastructure — from Linux systems and network foundations to containerized platforms and cloud environments.</i>
+  <i>I design, build, and secure infrastructure — from Linux systems and cloud platforms to containerized environments and network architecture.</i>
 </p>
 
 <p align="center">
@@ -19,74 +19,53 @@
 
 ## ☁️ Engineering Domains
 
-| Domain | Engineering Focus |
+| Domain | Focus |
 |---|---|
-| ☁️ **Cloud Infrastructure** | Infrastructure as Code, cloud architecture, provisioning, automation, scalability and configuration management |
-| 🛡️ **Cybersecurity** | Security hardening, IAM, least privilege, vulnerability management, network security and security monitoring |
-| 🖥️ **Linux & Systems** | Linux administration, services, processes, permissions, system troubleshooting and shell automation |
-| 🌐 **Networking** | TCP/IP, DNS, routing, firewalls, network segmentation, traffic analysis and connectivity |
-| ⚙️ **Platform Engineering** | Docker, Kubernetes, container orchestration, deployment workflows and infrastructure reliability |
+| ☁️ **Cloud Engineering** | Infrastructure as Code, cloud architecture, automation, resource orchestration, scalability |
+| 🛡️ **Cybersecurity** | Security architecture, hardening, IAM, network security, vulnerability assessment |
+| 🐧 **Linux Systems** | System administration, service management, shell automation, permissions, performance |
+| 🌐 **Networking** | Network architecture, segmentation, routing, firewalls, traffic analysis |
+| 📦 **Container Infrastructure** | Docker, Kubernetes, cluster management, service networking, deployment |
 
 ---
 
-## 🧰 Engineering Stack
+## 🧭 Engineering Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Linux-14532D?style=flat-square&logo=linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-14532D?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kubernetes-14532D?style=flat-square&logo=kubernetes&logoColor=white" />
-  <img src="https://img.shields.io/badge/Terraform-14532D?style=flat-square&logo=terraform&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ansible-14532D?style=flat-square&logo=ansible&logoColor=white" />
-  <img src="https://img.shields.io/badge/Networking-14532D?style=flat-square&logo=cisco&logoColor=white" />
-  <img src="https://img.shields.io/badge/Go-14532D?style=flat-square&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/Rust-14532D?style=flat-square&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-14532D?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-14532D?style=flat-square&logo=gnubash&logoColor=white" />
+  <img src="https://img.shields.io/badge/Terraform-14532D?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/Kubernetes-14532D?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/Docker-14532D?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-14532D?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
+  <img src="https://img.shields.io/badge/Ansible-14532D?style=flat-square&logo=ansible&logoColor=white" alt="Ansible" />
+  <img src="https://img.shields.io/badge/Go-14532D?style=flat-square&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/Rust-14532D?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Python-14532D?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Bash-14532D?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
 </p>
 
 ---
 
-## ⚙️ Infrastructure Lifecycle
+## ⚙️ Engineering Workflow
 
 ```text
-[ 01 ] DESIGN      ▸  Define architecture, infrastructure boundaries and requirements.
-[ 02 ] PROVISION   ▸  Automate infrastructure deployment and configuration.
-[ 03 ] CONFIGURE   ▸  Build Linux systems, networks and containerized environments.
-[ 04 ] HARDEN      ▸  Apply access controls, security policies and system hardening.
-[ 05 ] MONITOR     ▸  Observe system health, logs, performance and security events.
-[ 06 ] OPTIMIZE    ▸  Improve reliability, automate operations and eliminate weaknesses.
+[ 01 ] DESIGN    ▸  Define architecture, infrastructure requirements, and system boundaries.
+[ 02 ] BUILD     ▸  Provision environments, configure Linux systems, and deploy services.
+[ 03 ] AUTOMATE  ▸  Turn repeatable operations into scripts and infrastructure pipelines.
+[ 04 ] SECURE    ▸  Apply least privilege, hardening, segmentation, and security controls.
+[ 05 ] MONITOR   ▸  Observe system health, inspect logs, and identify operational failures.
+[ 06 ] IMPROVE   ▸  Test, document, refine, and eliminate infrastructure weaknesses.
 
-                    ↺  BUILD → OPERATE → IMPROVE
+                     ↺  continuously engineered
 ```
 
-Every environment should be reproducible. Every service should be observable. Every permission should have a purpose. Every security control should be verifiable.
+Infrastructure should be reproducible, observable, maintainable, and secure by design.
 
 ---
 
-## 🖥️ Systems Philosophy
+## 🐧 Engineering Principles
 
-- **Infrastructure as Code.** Build environments through version-controlled definitions, not undocumented manual configuration.
-- **Linux First.** Understand the operating system, its processes, services, permissions and networking before abstracting them away.
-- **Security by Design.** Integrate access control, isolation, encryption and hardening into the architecture from the beginning.
-- **Automation over Repetition.** Replace fragile manual operations with predictable scripts, pipelines and deployment workflows.
-- **Reliability through Observability.** Monitor system behavior, investigate failures and make infrastructure easier to operate.
-- **Engineering over Configuration.** Understand why systems work, not just which commands make them run.
-
----
-
-## 🎯 Engineering Engagements
-
-Focused on building and improving:
-
-- Cloud infrastructure architecture and deployment.
-- Linux server administration and system hardening.
-- Containerized platforms and Kubernetes environments.
-- Infrastructure automation and Infrastructure as Code.
-- Network architecture, segmentation and security.
-- Identity and access management.
-- Security monitoring and infrastructure reliability.
-
-<p align="center">
-  <img src="https://img.shields.io/badge/EMAIL-14532D?style=for-the-badge&logo=gmail&logoColor=white" />
-  <img src="https://img.shields.io/badge/LINKEDIN-052E16?style=for-the-badge&logo=linkedin&logoColor=white" />
-</p>
+- **Infrastructure as Code.** Infrastructure should be version-controlled, reproducible, and consistently deployed.
+- **Security by Design.** Access, network boundaries, secrets, and system permissions are architectural concerns from the beginning.
+- **Linux First.** Understand the operating system, processes, services, permissions, and networking beneath every deployment.
+- **Automate Repetition.** Replace fragile manual operations with tested scripts and reliable workflows.
+- **Reli
