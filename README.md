@@ -72,6 +72,7 @@ Available for:
 - Cybersecurity architecture and security reviews
 - Linux administration and systems hardening
 - Infrastructure automation and CI/CD pipelines
+- App development
 
 <p align="center">
   <img src="https://img.shields.io/badge/EMAIL-14532D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
