@@ -70,9 +70,9 @@ Available for:
 
 - Cloud engineering and architecture design
 - Cybersecurity architecture and security reviews
-- Linux administration and systems hardening
+- Linux administration and systems maintenance
 - Infrastructure automation and CI/CD pipelines
-- App development
+- Application development
 
 <p align="center">
   <img src="https://img.shields.io/badge/EMAIL-14532D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
