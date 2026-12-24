@@ -1,6 +1,5 @@
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2800&pause=900&color=4ADE80&center=true&vCenter=true&width=700&lines=KHALED+ABBASSI;THREAT+HUNTER;CLOUD+SENTINEL;TARGET+ACQUIRED;RECON+%E2%86%92+BUILD+%E2%86%92+SECURE+%E2%86%92+SCALE" alt="Khaled Abbassi, Cloud and Security Engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2800&pause=900&color=4ADE80&center=true&vCenter=true&width=700&lines=KHALED+ABBASSI;THREAT+HUNTER;CLOUD+SENTINEL;TARGET+ACQUIRED;RECON+%E2%86%92+TRACE+%E2%86%92+TRAP+%E2%86%92+SEAL" alt="Khaled Abbassi, Threat Hunter" />
 </p>
 
 <p align="center">
@@ -8,7 +7,7 @@
 </p>
 
 <p align="center">
-  <i>I hunt infrastructure weaknesses, eliminate misconfigurations, and build resilient cloud environments through automation, systems engineering, and security by design.</i>
+  <i>I hunt misconfigurations, dormant access, and silent drift in cloud environments, then build the mechanisms that fixes them.</i>
 </p>
 
 <p align="center">
@@ -21,7 +20,7 @@
 
 | Terrain | Prey |
 |---|---|
-| ☁️ **Cloud** | Infrastructure as Code, multi-account landing zones, scalable and resilient architecture, cost-aware design |
+| ☁️ **Cloud** | Infrastructure as code, multi-account landing zones, scalable and resilient architecture, cost-aware design |
 | 🛡️ **Cybersecurity** | Hardening, IAM design, detection engineering, vulnerability management, security architecture |
 | 🐧 **Systems** | Linux administration, automation, patching, performance tuning, service reliability |
 
@@ -43,17 +42,16 @@
 
 ## 📜 Hunt Log
 
-```text
-[ 01 ] RECON    ▸  Map infrastructure, network boundaries, services, and dependencies.
-[ 02 ] PROVISION ▸  Build reproducible environments and define infrastructure as code.
-[ 03 ] HARDEN   ▸  Secure Linux systems, container workloads, identities, and networks.
-[ 04 ] AUTOMATE ▸  Engineer repeatable deployments, configurations, and operational tasks.
-[ 05 ] MONITOR  ▸  Track system health, inspect logs, and detect configuration drift.
-[ 06 ] REFINE   ▸  Eliminate weaknesses, improve reliability, and strengthen architecture.
+```
+[ 01 ] RECON    ▸  Map the attack surface. Enumerate roles, endpoints, and trust paths.
+[ 02 ] IOC      ▸  Spot the indicators: the odd token, the unexpected assume-role, the drifted config.
+[ 03 ] PIVOT    ▸  Trace lateral movement. Follow the path back to its origin and forward to its blast radius.
+[ 04 ] TRAP     ▸  Write detections mapped to MITRE ATT&CK TTPs so the same behavior trips the wire.
+[ 05 ] SEAL     ▸  Close the gap in code. Remediate at the source, not the symptom.
              ↺  next hunt begins
 ```
 
-Every deployment should be reproducible. Every system should be observable. Every security control should have a purpose.
+Every finding becomes a detection, and every detection gets replayed. A hunt is never closed. It just moves to a harder target.
 
 ---
 
@@ -62,8 +60,6 @@ Every deployment should be reproducible. Every system should be observable. Ever
 - **Secure by design.** Build security into the architecture from the start, not bolted on later.
 - **Automate everything.** If a task is done twice by hand, it belongs in code.
 - **Least privilege.** Every role, port, and account gets only what it needs.
-- **Infrastructure as Code.** Infrastructure should be version-controlled and reproducible.
-- **Linux first.** Understand the systems beneath every deployment.
 - **Document the system.** Clear runbooks and diagrams keep infrastructure understandable under pressure.
 
 ---
@@ -74,11 +70,9 @@ Available for:
 
 - Cloud engineering and architecture design
 - Cybersecurity architecture and security reviews
-- Linux administration and systems maintenance
+- Linux administration and systems hardening
 - Infrastructure automation and CI/CD pipelines
-- Containerization and Kubernetes environments
-- Network architecture and security hardening
-- Application development
+- App development
 
 <p align="center">
   <a href="mailto:khaledabbassi1053@gmail.com">
