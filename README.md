@@ -73,7 +73,7 @@ Available for:
 - Cybersecurity architecture and security reviews
 - Linux administration and systems hardening
 - Infrastructure automation and CI/CD pipelines
-- App development
+- Application development
 
 <p align="center">
   <a href="mailto:khaledabbassi1053@gmail.com">
