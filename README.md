@@ -76,7 +76,9 @@ Available for:
 - Application development
 
 <p align="center">
-  <a href="mailto:khaledabbassi1053@gmail.com">Email: khaledabbassi1053@gmail.com</a>
+  <a href="mailto:khaledabbassi1053@gmail.com"><img src="https://img.shields.io/badge/EMAIL-14532D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:khaledabbassi1053@gmail.com">khaledabbassi1053@gmail.com</a>
   &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/khalid-abbassi-38028424b">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/khalid-abbassi-38028424b"><img src="https://img.shields.io/badge/LINKEDIN-14532D?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/khalid-abbassi-38028424b">Khaled Abbassi</a>
 </p>
