@@ -36,6 +36,7 @@
   <img src="https://img.shields.io/badge/Rust-14532D?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/Python-14532D?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Bash-14532D?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/Git-14532D?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
 
 ---
